@@ -19,7 +19,7 @@ Klavye dilini bildiren komut dosyasına bir kısayol tuşu atamak için aşağı
 * "NVDA + N" tuşlarına basarak NVDA menüsünü açın;
 * NVDA tercihler menüsüne gidin;
 * Ardından "Girdi tuşları" alt menüsüne gidin.
-* Daha sonra "Giriş" kategorisini seçin ve sağ ok tuşuyla açın.
+* Daha sonra "Girdi" kategorisini seçin ve sağ ok tuşuyla açın.
 * "Kullanılan klavyenin dilini verir, iki kez basıldığında sistemin varsayılan dilini verir" etiketli öğeye gidin;
 * Bu işlem tamamlandığında, bir kısayol tuşu eklemek için Alt + A tuşlarına basın ve "NVDA + F4" veya seçtiğiniz başka bir kısayol tuşunu yazın;
 * Bunu yaptıktan sonra, yukarı ok tuşuna bir kez basın, "seçtiğiniz kısayol tuşu, tüm düzenler" ifadesini duyacaksınız;
@@ -32,7 +32,7 @@ Klavye dilini bildiren komut dosyasına bir kısayol tuşu atamak için aşağı
 
 ## 20240326.0.0 İçin Değişiklikler
 
-* nvda-2024.1 için uyumluluk güncellendi;
+* NVDA 2024.1 için uyumluluk güncellendi;
 * İndirme bağlantısı readme dosyasından kaldırıldı, gelecekteki güncellemeler için indirme bağlantısı artık yalnızca eklenti mağazasından erişilebilir olacaktır.
 
 ## 20231229.0.0 İçin Değişiklikler ##
@@ -60,13 +60,13 @@ Klavye dilini bildiren komut dosyasına bir kısayol tuşu atamak için aşağı
 ## 19.02 Sürümü İçin Değişiklikler ##
 
 * Sürüm numaralandırması YY.AA formatı kullanılarak değiştirildi (2 haneli yıl, ardından bir nokta, ardından 2 haneli ay);
-* nvda 2019.1 sürümünden beri mevcut olan yeni eklenti sürüm numaralandırma formatıyla uyumluluk eklendi.
+* NVDA 2019.1 sürümünden beri mevcut olan yeni eklenti sürüm numaralandırma biçimiyle uyumluluk eklendi.
 
 ## 1.1 Sürümü İçin Değişiklikler ##
 
 * Eklentinin adı getCurKeyboardLanguage yerine sayCurrentKeyboardLanguage olarak değiştirildi;
 * Eklentiye GPL lisansı eklendi;
-* getCurKeyboardLanguage komut dosyası "Sistem durumu" kategorisine eklendi;
+* GetCurKeyboardLanguage komutu "Sistem durumu" kategorisine eklendi;
 * Koddaki bazı hatalar düzeltildi.
 
 ## 1.0 Sürümü İçin Değişiklikler ##
